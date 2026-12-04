@@ -1,0 +1,20 @@
+[package]
+name = "dark-secret-scanner"
+version = "3.0.7"
+edition = "2021"
+description = "DARK SECRET SCANNER - secret scanner for GitHub repos and folders with Bengali/Banglish context and Bangladesh payment patterns"
+license = "MIT"
+authors = ["DARK IBRAHIM"]
+
+[[bin]]
+name = "dark-secret-scanner"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

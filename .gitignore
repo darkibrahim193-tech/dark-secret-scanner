@@ -1,0 +1,6 @@
+/target
+report.json
+report.sarif
+report.html
+*.sarif
+.env
